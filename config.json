@@ -1,0 +1,12 @@
+{
+    "default_separator": "demucs",
+    "default_quality": "medium",
+    "default_model_type": "so-vits-svc",
+    "default_epochs": 100,
+    "default_volume_balance": 0.7,
+    "default_output_format": "mp3",
+    "clean_temp_files": true,
+    "sample_rate": 44100,
+    "n_fft": 1024,
+    "hop_length": 256
+}
